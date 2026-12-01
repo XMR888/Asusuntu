@@ -24,11 +24,11 @@ https://github.com/XMR888/Asusuntu/releases/tag/0.1.0-preview.1
 | [boot-internal.img](./asusuntu/boot-internal.img) | Пробная и постоянная загрузка Ubuntu с внутреннего `userdata`, метка `ASUSUNTU`. |
 | [ubuntu.img.zst](./asusuntu/ubuntu.img.zst) | Чистая Ubuntu Touch 24.04-2.x, ARM64, сборка UBports №171, с Halium 13 и модулями для ZenFone 8. Распакованный образ занимает 4 637 741 056 байт. |
 
-Там же доступны [приложение Field Track](./asusuntu/fieldtrack.asusuntu_0.1.2_all.click) и [исходники адаптации](./asusuntu/port-source.zip). Полного заводского RAW ASUS в комплекте нет. Для возврата к Android заранее сохраните штатный `boot.img` сборки `.61` вне телефона и флешки.
+Там же доступны [приложение Field Track](./asusuntu/fieldtrack.asusuntu_0.1.2_all.click) и [исходники адаптации](./asusuntu/port-source.zip). Полного заводского RAW ASUS в комплекте нет, можно скачать на оффсайте. Для возврата к Android заранее сохраните штатный `boot.img` сборки `.61` вне телефона и флешки.
 
 Если вы клонировали репозиторий через Git, установите Git LFS и выполните `git lfs pull` из его корня, чтобы получить образы целиком. [Работа с большими файлами на GitHub](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-git-large-file-storage)
 
-Нужны один телефон, заряженная батарея, кабель USB с передачей данных, USB-C OTG и отдельная USB-флешка от 8 ГБ с разделом для форматирования. Для работы с RAW рекомендуется 15 ГБ свободного места на ПК. В Ubuntu/Debian установите утилиты и проверьте образы. При ошибке SHA-256 скачайте соответствующий файл заново. [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools)
+Нужны один телефон, заряженная батарея, кабель USB с передачей данных, USB-C OTG и отдельная USB-флешка от 8 ГБ с разделом для форматирования желательно USB3 с индикатором работы, первоначальная инициализация идет под черным экраном и может занимать до 20-ти минут. Для работы с RAW рекомендуется 15 ГБ свободного места на ПК. В Ubuntu/Debian установите утилиты и проверьте образы. При ошибке SHA-256 скачайте соответствующий файл заново. [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools)
 
 ```bash
 sudo apt install adb fastboot zstd e2fsprogs util-linux unzip
