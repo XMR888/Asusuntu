@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.sha256 text eol=lf
+*.manifest text eol=lf
+SHA256SUMS text eol=lf
+asusuntu/*.img filter=lfs diff=lfs merge=lfs -text
+asusuntu/*.img.zst filter=lfs diff=lfs merge=lfs -text
